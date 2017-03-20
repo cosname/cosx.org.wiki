@@ -16,4 +16,11 @@
 
 ![path-2 分支](https://cloud.githubusercontent.com/assets/163582/24068541/8667490c-0b5f-11e7-9db0-839e1d584d7d.png)
 
-如果会用 GIT，那么按照一般的套路走就可以了，点 Fork 按钮把这个库复制到自己账户下，建新的分支，比如 `git checkout -b yihui/0317`，然后开始工作，最后把新的分支推上 Github，然后提交合并请求。不太推荐每次都用你的 master 分支。
+如果会用 GIT，那么按照一般的套路走就可以了，点 Fork 按钮把这个库复制到自己账户下，建新的分支，比如 `git checkout -b yihui/0317`，然后开始工作，最后把新的分支推上 Github，然后提交合并请求。不太推荐每次都用你的 master 分支，而是一篇文章对应一个分支，要特别注意，每次新建分支的时候**先回到主分支**再建，例如：
+
+```sh
+git checkout master
+git checkout -b edit/0317
+```
+
+这里的分支名称 `edit/0317` 是任意给的，你可以自己根据具体情况命名分支。

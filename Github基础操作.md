@@ -4,7 +4,7 @@
 ***
 
 
-如果不会用 GIT，那么可以在 Github 上打开相应的文件，点击编辑按钮直接编辑 .md 文件，随后 Github 会指导你提交合并请求（pull request，简称 PR）：
+如果不会用 GIT，那么可以在 Github 上的 [cosx.org](https://github.com/cosname/cosx.org/) 库里打开相应的文件（切记**不要在自己账号下的 cosx.org 库里面打开！**），点击编辑按钮直接编辑 .md 文件，随后 Github 会指导你提交合并请求（pull request，简称 PR）：
 
 ![screen shot 2017-03-16 at 5 20 07 pm](https://cloud.githubusercontent.com/assets/163582/24021099/2c45cf90-0a6d-11e7-9cba-d67d555ce51a.png)
 

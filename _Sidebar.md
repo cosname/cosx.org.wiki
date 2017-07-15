@@ -3,5 +3,6 @@
     - [文章编辑规则](https://github.com/cosname/cosx.org/wiki/%E6%96%87%E7%AB%A0%E7%BC%96%E8%BE%91%E8%A7%84%E5%88%99)
     - [文章预览](https://github.com/cosname/cosx.org/wiki/%E6%96%87%E7%AB%A0%E9%A2%84%E8%A7%88)
     - [评审工作](https://github.com/cosname/cosx.org/wiki/%E8%AF%84%E5%AE%A1%E5%B7%A5%E4%BD%9C)
+    - [文章评论](https://github.com/cosname/cosx.org/wiki/%E6%96%87%E7%AB%A0%E8%AF%84%E8%AE%BA)
 - **Github使用**
     - [Github基础操作](https://github.com/cosname/cosx.org/wiki/Github%E5%9F%BA%E7%A1%80%E6%93%8D%E4%BD%9C)

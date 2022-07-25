@@ -8,3 +8,5 @@
     - [Github基础操作](https://github.com/cosname/cosx.org/wiki/Github%E5%9F%BA%E7%A1%80%E6%93%8D%E4%BD%9C)
 - **历史归档**
     - [关于主站](https://github.com/cosname/cosx.org/wiki/%E5%85%B3%E4%BA%8E%E4%B8%BB%E7%AB%99)
+- **微信端**
+    - [基本流程](https://github.com/cosname/cosx.org/wiki/%E5%BE%AE%E4%BF%A1%E7%AB%AF%E6%B5%81%E7%A8%8B)
